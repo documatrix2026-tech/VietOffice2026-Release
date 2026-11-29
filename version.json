@@ -1,6 +1,6 @@
 {
     "LatestVersion":  "2026.5.21",
-    "ReleaseDate":  "2026-11-28",
+    "ReleaseDate":  "2026-11-29",
     "Changelog":  "- Ra mắt chính thức [M5] AI OCR Bóc Tách Hóa Đơn PDF Scan \u0026 Ảnh Chụp Bill.\n- Hỗ trợ 6 kênh linh hoạt: Windows OCR Offline (0đ), Google Gemini Vision, OpenAI ChatGPT Vision, Anthropic Claude Vision, OpenAI-Compatible (Groq/Ollama/OpenRouter) và Server Quota VietOffice.\n- Bảo mật API Key cục bộ theo từng hãng, hỗ trợ kéo-thả nhiều ảnh/PDF, Mẫu Thực Chiến 1-click và đẩy thẳng dữ liệu sang M2 (17 Bộ Dò Thuế \u0026 Tờ khai 01/GTGT).",
     "DownloadUrl32":  "https://github.com/documatrix2026-tech/VietOffice2026-Release/releases/download/v2026.5.21/VietExcel32.xll",
     "DownloadUrl64":  "https://github.com/documatrix2026-tech/VietOffice2026-Release/releases/download/v2026.5.21/VietExcel64.xll",
