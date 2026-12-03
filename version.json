@@ -1,8 +1,8 @@
 {
-    "LatestVersion":  "2026.5.22",
-    "ReleaseDate":  "2026-12-01",
-    "Changelog":  "- Ra mắt chính thức [M5] AI OCR Bóc Tách Hóa Đơn PDF Scan \u0026 Ảnh Chụp Bill.\n- Hỗ trợ 6 kênh linh hoạt: Windows OCR Offline (0đ), Google Gemini Vision, OpenAI ChatGPT Vision, Anthropic Claude Vision, OpenAI-Compatible (Groq/Ollama/OpenRouter) và Server Quota VietOffice.\n- Bảo mật API Key cục bộ theo từng hãng, hỗ trợ kéo-thả nhiều ảnh/PDF, Mẫu Thực Chiến 1-click và đẩy thẳng dữ liệu sang M2 (17 Bộ Dò Thuế \u0026 Tờ khai 01/GTGT).",
-    "DownloadUrl32":  "https://github.com/documatrix2026-tech/VietOffice2026-Release/releases/download/v2026.5.22/VietExcel32.xll",
-    "DownloadUrl64":  "https://github.com/documatrix2026-tech/VietOffice2026-Release/releases/download/v2026.5.22/VietExcel64.xll",
+    "LatestVersion":  "2026.5.23",
+    "ReleaseDate":  "2026-12-04",
+    "Changelog":  "- Tối ưu Kho Video Hướng Dẫn (A-Z) với mô hình 3 điểm chạm gọn nhẹ: nút Kho Video HD ở cụm trung tâm, mục Video HD ngay đầu các Menu chuyên ngành và nút ▶ Video HD trên Header 9 Form Studio (M1..M13, Trộn Word, Đóng Dấu).\n- Nâng cấp toàn diện [M2] Bóc Tách & Kiểm Toán Hóa Đơn PDF/XML/ZIP: đọc bảng PDF theo lưới ô chữ nhật thực tế (chuẩn hóa tiêu đề nhiều dòng, ô gộp ngang, ô trống, chiết khấu & số âm trong ngoặc).\n- Hỗ trợ XML đa nhà cung cấp: gỡ vỏ bọc <TDiep>, quét sâu <TTKhac>/<TTin>, tổng hợp nhiều thuế suất <LTSuat>, nhận diện Máy tính tiền (MTT), XML TT32 cũ, Phí BVMT xăng dầu và tự loại trùng XML+PDF trong file .zip.",
+    "DownloadUrl32":  "https://github.com/documatrix2026-tech/VietOffice2026-Release/releases/download/v2026.5.23/VietExcel32.xll",
+    "DownloadUrl64":  "https://github.com/documatrix2026-tech/VietOffice2026-Release/releases/download/v2026.5.23/VietExcel64.xll",
     "IsMandatory":  false
 }
