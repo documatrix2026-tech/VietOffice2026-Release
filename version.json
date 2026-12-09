@@ -1,8 +1,8 @@
 {
-    "LatestVersion":  "2026.5.23",
-    "ReleaseDate":  "2026-12-04",
-    "Changelog":  "- Tối ưu Kho Video Hướng Dẫn (A-Z) với mô hình 3 điểm chạm gọn nhẹ: nút Kho Video HD ở cụm trung tâm, mục Video HD ngay đầu các Menu chuyên ngành và nút ▶ Video HD trên Header 9 Form Studio (M1..M13, Trộn Word, Đóng Dấu).\n- Nâng cấp toàn diện [M2] Bóc Tách & Kiểm Toán Hóa Đơn PDF/XML/ZIP: đọc bảng PDF theo lưới ô chữ nhật thực tế (chuẩn hóa tiêu đề nhiều dòng, ô gộp ngang, ô trống, chiết khấu & số âm trong ngoặc).\n- Hỗ trợ XML đa nhà cung cấp: gỡ vỏ bọc <TDiep>, quét sâu <TTKhac>/<TTin>, tổng hợp nhiều thuế suất <LTSuat>, nhận diện Máy tính tiền (MTT), XML TT32 cũ, Phí BVMT xăng dầu và tự loại trùng XML+PDF trong file .zip.",
-    "DownloadUrl32":  "https://github.com/documatrix2026-tech/VietOffice2026-Release/releases/download/v2026.5.23/VietExcel32.xll",
-    "DownloadUrl64":  "https://github.com/documatrix2026-tech/VietOffice2026-Release/releases/download/v2026.5.23/VietExcel64.xll",
+    "LatestVersion":  "2026.5.28",
+    "ReleaseDate":  "2026-12-10",
+    "Changelog":  "- Nâng cấp toàn diện Phân hệ [M11] Đồng Bộ \u0026 Kiểm Toán Nhập – Xuất – Tồn Đa Kho / Đa Ngành: Chuyển DanhMuc_VatTu (tblDanhMuc) và PhatSinh_NXT (tblPhatSinh) thành Excel Table tự giãn công thức liên kết 2 chiều khi thêm dòng mới, tô màu nền nhận diện cột công thức sống (#EFF6FF), đưa hàng tổng SUBTOTAL(9,...) lên đầu bảng.\n- Bổ sung bộ sinh mã vật tư chuẩn tự động (TAOMA_VATTU + tự điền MaHang \u0026 cảnh báo trùng ngữ nghĩa khi nhập TenHang trên DanhMuc_VatTu) và gợi ý hệ số quy đổi tự động theo TCVN (GOIY_HESO_QUYDOI).\n- Tích hợp chống trùng giao dịch 4 lớp khi gộp/nhập nhanh, hoàn thiện xuất phiếu 01-VT / 02-VT căn cột động chống trùng tab, nâng cấp giao diện 2 cột SiteTemplateConfigDialog \u0026 tab màu MultiWarehouseInventoryForm.\n- Cô lập VietExcel.AiWorker.exe (64-bit) sang thư mục AiWorker riêng giúp Ribbon Excel 32-bit hiển thị đủ 100% icon và chạy ONNX OCR (PaddleOCR + TableTransformer) mượt mà trên Windows 64-bit.",
+    "DownloadUrl32":  "https://github.com/documatrix2026-tech/VietOffice2026-Release/releases/download/v2026.5.28/VietExcel32.xll",
+    "DownloadUrl64":  "https://github.com/documatrix2026-tech/VietOffice2026-Release/releases/download/v2026.5.28/VietExcel64.xll",
     "IsMandatory":  false
 }
